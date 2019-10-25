@@ -18,6 +18,7 @@ Are you new to Git and/or GitHub? If so we have compiled a few links of useful v
 
 The [Git Hub Videos](https://github.com/codonlibrary/codonPython/wiki/GitGuidance) introduce  Branches, Forks and Pull Request, as well as the use of Command Line in Git. 
 
+Useful links to local Git use coming soon.
 
 
 
