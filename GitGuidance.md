@@ -9,3 +9,8 @@ Not used to lingo?
 Hopefully this [jargon buster](https://github.com/codonlibrary/codonPython/wiki/_new) can help!
 
 ## GitCheatSheet
+
+Useful Git commands are found [here](https://github.com/codonlibrary/codonPython/wiki/GitCheatSheet).
+
+
+
