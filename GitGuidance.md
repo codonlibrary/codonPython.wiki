@@ -6,4 +6,4 @@ The how to articles give guidance to codon and GitHub [usage.](https://github.co
 
 Not used to lingo? 
 
-Hopefully this [jargon buster]() can help!
+Hopefully this [jargon buster](https://github.com/codonlibrary/codonPython/wiki/_new) can help!
