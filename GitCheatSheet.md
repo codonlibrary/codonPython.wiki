@@ -41,5 +41,5 @@ $ git push [alias][branch]
 **Transmit** local branch commits to **remote** repository branch.
 
 
-> This is not an exhaustive document of the most common GitBash commands, if there are any youse use on frequently that have been missed additions are welcomed.
+> This is not an exhaustive document of the most common GitBash commands. If there are any you use frequently that have been missed additions are welcomed.
 
