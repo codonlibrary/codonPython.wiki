@@ -1,6 +1,6 @@
 _The below git commands have taken from an [online cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf). The commands can be entered into your GitBash._
 
-This document contains useful Git commands, though if any have been missed additions are welcomed.
+
 
 ### GitClone
 ```r
@@ -39,4 +39,7 @@ $ Git commit -m “[descriptive message]"
 $ git push [alias][branch]
 ```
 **Transmit** local branch commits to **remote** repository branch.
+
+
+> This is not an exhaustive document of the most common GitBash commands, if there are any youse use on frequently that have been missed additions are welcomed.
 
