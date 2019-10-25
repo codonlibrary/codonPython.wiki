@@ -12,5 +12,12 @@ Hopefully this [jargon buster](https://github.com/codonlibrary/codonPython/wiki/
 
 Useful Git commands are found [here](https://github.com/codonlibrary/codonPython/wiki/GitCheatSheet).
 
+## Git and GitHub for Beginners
+
+Are you new to Git and/or GitHub? If so we have compiled a few links of useful videos that will get you up to speed. 
+
+[Git Hub Videos](https://github.com/codonlibrary/codonPython/wiki/GitGuidance), can be found here.  Branches, Forks and Pull Request are introduced as well as the use of Command Line in Git. 
+
+
 
 
