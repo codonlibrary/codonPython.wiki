@@ -1,4 +1,4 @@
-###Remove a Commit
+### Remove a Commit
 
 1.Type the following command into git bash (optional: you can include the hash value of the commit if you want to reset a specific commit).
 ```r
