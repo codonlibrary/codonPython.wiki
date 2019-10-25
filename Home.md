@@ -4,7 +4,7 @@ Codon is a project working towards creating a code repository to increase code s
 
 ## GitGuidance
 
-If you're new to  Git or GitHub follow this [link](), require any guidance.
+If you're new to  Git or GitHub follow this [link](https://github.com/codonlibrary/codonPython/wiki/GitGuidance), require any guidance.
 
 
 ### By sharing code we:
