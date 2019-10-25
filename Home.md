@@ -27,4 +27,7 @@ Codon is a project working towards creating a code repository to increase code s
 
 **Output routines:** best practice output routines for tabular, graphical and model outputs, providing a consistent look and feel to reports
 
- [How to articles](https://github.com/codonlibrary/codonPython/wiki/How-To-Articles)
+
+## How to Articles 
+
+The how to articles give guidance to codon and GitHub [usage.](https://github.com/codonlibrary/codonPython/wiki/How-To-Articles)
