@@ -1,6 +1,6 @@
 [The Git and Github for Poets](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV) is a useful series on Git and Github basics for beginner, that cover topics such as;
 
-GitHub Basics 
+**GitHub Basics** 
 
 1.1 [Introduction to GitHub](https://www.youtube.com/watch?v=BCQHnlnPusY)
 
@@ -10,7 +10,7 @@ GitHub Basics
 
 1.4 [Issues](https://www.youtube.com/watch?v=WMykv2ZMyEQ)
 
-Command Line
+**Command Line**
 
 1.5 [Intro to Command Line](https://www.youtube.com/watch?v=oK8EvVeVltE)
 
