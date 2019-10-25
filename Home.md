@@ -2,9 +2,10 @@
 
 Codon is a project working towards creating a code repository to increase code sharing, consistency of code and coding standards, and collaboration both within the DIS directorate and beyond. The code repository is surfaced on GitHub, and Python and R code is packaged for ease of use in workflows on platforms such as Databricks. The link to the code repository can be found on the left in 'Space Shortcuts'.
 
-### How to Articles 
+## GitGuidance
 
-The how to articles give guidance to codon and GitHub [usage.](https://github.com/codonlibrary/codonPython/wiki/How-To-Articles)
+If you're new to  Git or GitHub follow this [link](), require any guidance.
+
 
 ### By sharing code we:
 
