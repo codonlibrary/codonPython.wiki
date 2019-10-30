@@ -1,6 +1,6 @@
 ## What is Codon?
 
-Codon is a project working towards creating a code repository to increase code sharing, consistency of code and coding standards, and encourage collaboration both within the DIS directorate and beyond. The code repository is surfaced on GitHub, and Python and R code is packaged for ease of use in workflows on platforms such as Databricks. The link to the code repository can be found on the left in 'Space Shortcuts'.
+The codon project was created to increase code sharing, consistancy of code and coding standards and encourage collaboration. The repository contains Python, R and SQL code for ease of use in workflows on platforms used within NHS Digital such as Databricks. Further information for NHS Digital staff can be found here, via our internal confluence page. codonPython aims to reduce the barrier for entry for analysis and provide software development experience for those at a higher level of technical ability.
 
 ## GitGuidance
 
