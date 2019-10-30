@@ -1,4 +1,4 @@
-_The below git commands have taken from an [online cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf). The commands can be entered into your GitBash._
+_The below git commands have taken from an [online cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf). The commands can be entered into GitBash/Command prompt._
 
 
 
@@ -40,6 +40,9 @@ $ git push [alias][branch]
 ```
 **Transmit** local branch commits to **remote** repository branch.
 
+<br />
+<br />
+<br />
 
 > This is not an exhaustive document of the most common GitBash commands. If there are any you use frequently that have been missed additions are welcomed.
 
