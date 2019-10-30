@@ -4,7 +4,7 @@
 
 Once the repository has been cloned to your local machine complete the following steps to navigate the branches.
 
-1. List all the available branches
+1. List all available branches
 
 ```r
 $ git branch -a
