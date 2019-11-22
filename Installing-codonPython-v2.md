@@ -15,3 +15,9 @@ _for NHS Digital staff this may need downloading via ZENworks, a resolveIT or on
 
 `python -m pip install --user git+https://github.com/codonlibrary/codonPython.git`
 
+It should start to load and look something like this:
+![Image of code showing package being installed](<a href="https://ibb.co/q7W2Nbv"><img src="https://i.ibb.co/34MPptn/Install.png" alt="Install" border="0"></a>)
+
+
+*Images may be blurred to hide identifiable information
+
