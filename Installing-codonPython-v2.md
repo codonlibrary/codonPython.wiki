@@ -21,6 +21,7 @@ It should start to load and look something like this:
 2. Import whichever function you wish to use
 
 **Example:**
+
 Here is an example of importing and using the suppress_value function:
 <a href="https://ibb.co/vVzNX2B"><img src="https://i.ibb.co/MZNzBqh/example-use.png" alt="example-use" border="0"></a>
 
