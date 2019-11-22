@@ -9,7 +9,7 @@ Clone a local repository to your machine from the remote repository using GitBas
 
 This software may be directly installed onto your machine or be available via an alternative platform e.g. anaconda
 
-_for NHS Digital staff this may need downloading via ZENworks, a resolveIT or on a virtual machine_
+_-For NHS Digital staff this may need downloading via ZENworks, a resolveIT or on a virtual machine_
 
 1. Open a command prompt and enter the following:
 
@@ -21,8 +21,8 @@ It should start to load and look something like this:
 2. Import whichever function you wish to use
 
 **Example:**
-
-
+Here is an example of importing and using the suppress_value function:
+<a href="https://ibb.co/vVzNX2B"><img src="https://i.ibb.co/MZNzBqh/example-use.png" alt="example-use" border="0"></a>
 
 
 **Common Errors**
@@ -31,12 +31,13 @@ If you see an error like this, you may not have python installed correctly
 <a href="https://ibb.co/Ws759kR"><img src="https://i.ibb.co/rvq0PxX/Python-error.png" alt="Python-error" border="0"></a>
 
 
-
-If you see an error like this you may not have git installed correctly
+If you see an error like this you may not have git installed correctly. 
 <a href="https://ibb.co/9vPCW10"><img src="https://i.ibb.co/rt91Hzh/Git-error.png" alt="Git-error" border="0"></a>
 
+Try following the instructions [here](https://stackoverflow.com/questions/20666989/bower-enogit-git-is-not-installed-or-not-in-the-path) to set your PATH correctly
 
 If you see an error like this, you may not have pip installed correctly
+<a href="https://ibb.co/vh3dRcH"><img src="https://i.ibb.co/PMcW0rN/pip-error.png" alt="pip-error" border="0"></a>
 
 *Images may be blurred to hide identifiable information
 
