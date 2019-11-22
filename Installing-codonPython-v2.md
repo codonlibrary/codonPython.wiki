@@ -18,6 +18,15 @@ _for NHS Digital staff this may need downloading via ZENworks, a resolveIT or on
 It should start to load and look something like this:
 <a href="https://ibb.co/q7W2Nbv"><img src="https://i.ibb.co/34MPptn/Install.png" alt="Install" border="0"></a>
 
+**Common Errors**
+
+If you see an error like this:
+<a href="https://ibb.co/Ws759kR"><img src="https://i.ibb.co/rvq0PxX/Python-error.png" alt="Python-error" border="0"></a>
+you may not have python installed correctly
+
+If you see an error like this:
+<a href="https://ibb.co/9vPCW10"><img src="https://i.ibb.co/rt91Hzh/Git-error.png" alt="Git-error" border="0"></a>
+you may not have git installed correctly
 
 *Images may be blurred to hide identifiable information
 
