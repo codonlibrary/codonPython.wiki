@@ -22,10 +22,12 @@ It should start to load and look something like this:
 
 If you see an error like this:
 <a href="https://ibb.co/Ws759kR"><img src="https://i.ibb.co/rvq0PxX/Python-error.png" alt="Python-error" border="0"></a>
+
 you may not have python installed correctly
 
 If you see an error like this:
 <a href="https://ibb.co/9vPCW10"><img src="https://i.ibb.co/rt91Hzh/Git-error.png" alt="Git-error" border="0"></a>
+
 you may not have git installed correctly
 
 *Images may be blurred to hide identifiable information
