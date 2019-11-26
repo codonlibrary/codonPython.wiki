@@ -40,3 +40,4 @@ If you see an error like this, you may not have pip installed correctly.
 
 *Images may be blurred to hide identifiable information
 
+If you have any issues please email codon.library@nhs.net.
