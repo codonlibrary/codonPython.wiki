@@ -8,13 +8,13 @@ _If checking out an existing branch, use the following command to ensure your ve
 
 <a href="https://ibb.co/crLKt81"><img src="https://i.ibb.co/sVHpQ12/git-pull.png" alt="git-pull" border="0"></a>
 
-2. 
+2. Follow instruction a or b depending on whether you are editing an existing file, or adding a new file.
 
-**If editing a file:**
+If **editing** a file:
 
 a) Open the file you wish to edit in your chosen editor e.g. notepad, VS code etc. Edit the file (ensuring any code complies with [`codon` style guides](https://github.com/codonlibrary/codonPython/blob/master/CONTRIBUTING.md)) and then save it.
 
-**If adding a new file:**
+If **adding a new file**:
 
 b) Copy the file (ensuring any code complies with [`codon` style guides](https://github.com/codonlibrary/codonPython/blob/master/CONTRIBUTING.md) to wherever you have cloned the repository on your local machine, ensuring the file is in the correct folder.
 
