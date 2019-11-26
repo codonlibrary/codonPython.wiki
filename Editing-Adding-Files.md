@@ -16,7 +16,7 @@ a) Open the file you wish to edit in your chosen editor e.g. notepad, VS code et
 
 If **adding a new file**:
 
-b) Copy the file (ensuring any code complies with [`codon` style guides](https://github.com/codonlibrary/codonPython/blob/master/CONTRIBUTING.md) to wherever you have cloned the repository on your local machine, ensuring the file is in the correct folder.
+b) Copy the file (ensuring any code complies with [`codon` style guides](https://github.com/codonlibrary/codonPython/blob/master/CONTRIBUTING.md)) to wherever you have cloned the repository on your local machine, ensuring the file is in the correct folder.
 
 3. Stage any changes you have made by typing the following into GitBash:
 
