@@ -1,7 +1,5 @@
 ### Installation 
 
-Clone a local repository to your machine from the remote repository using GitBash/Command Line.
-
 **Requirements**
 * [Git](https://git-scm.com/) installed on machine.
 * [Python](https://www.python.org/downloads/) installed on machine.
