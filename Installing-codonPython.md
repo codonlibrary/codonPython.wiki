@@ -13,7 +13,7 @@ _-For NHS Digital staff this may need downloading via ZENworks, a resolveIT or o
 
 `python -m pip install --user git+https://github.com/codonlibrary/codonPython.git`
 
-It should start to load and look something like this:
+It should start to load and look something like this [click image to enlarge] :
 <a href="https://ibb.co/q7W2Nbv"><img src="https://i.ibb.co/34MPptn/Install.png" alt="Install" border="0"></a>
 
 2. Import whichever function you wish to use.
