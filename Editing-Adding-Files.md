@@ -1,6 +1,6 @@
 The following instructions show you how to use Git to make any editions to files already in the repository or how to add a new file to the repository. 
 
-1. Checkout or create a new branch using GitBash depending on the type of work you are doing. If you are unsure, email codon.library@nhs.net.
+1. Checkout or create a new branch using GitBash depending on the type of work you are doing. If you are unsure whether to use an existing branch or create a new one then email codon.library@nhs.net.
 
 a) If checking out an existing branch, use the following command to ensure your version of this branch is up to date.
 
