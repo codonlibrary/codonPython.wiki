@@ -38,4 +38,5 @@ b) Copy the file (ensuring any code complies with [`codon` style guides](https:/
 
 Any changes you made will now be visible on your clone of the repository on your GitHub account. We suggest only committing changes once you are happy with them, rather than committing an unfinished piece of work several times. In this scenario you should stage several changes (instruction 3), then commit them all once you are happy.  
 
+These changes will still only be visible on your local clone of the repository. You must then request to merge these changes into the `codonPython` repository by submitting a pull request. Instructions on doing this can be found here.
 
