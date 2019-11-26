@@ -8,7 +8,7 @@ _If checking out an existing branch, use the following command to ensure your ve
 
 <a href="https://ibb.co/crLKt81"><img src="https://i.ibb.co/sVHpQ12/git-pull.png" alt="git-pull" border="0"></a>
 
-2. Follow instruction a or b depending on whether you are editing an existing file, or adding a new file.
+2. Follow instruction 2a or 2b depending on whether you are editing an existing file, or adding a new file.
 
 If **editing** a file:
 
