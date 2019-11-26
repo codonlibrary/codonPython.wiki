@@ -20,7 +20,7 @@ b) Copy the file (ensuring any code complies with [`codon` style guides](https:/
 
 3. Stage any changes you have made by typing the following into GitBash:
 
-`git add <name_of_file>>`
+`git add <name_of_file>`
 
 <a href="https://ibb.co/JyWXj14"><img src="https://i.ibb.co/xfKVqk0/git-add.png" alt="git-add" border="0"></a>
 
