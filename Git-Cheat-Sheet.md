@@ -31,7 +31,7 @@ $ git add .
 ```r
 $ git add --patch
 ```
-Add a **ﬁle** as it looks now to your next commit (stage).
+Add a **ﬁle/s** as it looks now to your next commit (stage).
 
 ```r
 $ Git commit -m “[descriptive message]"
