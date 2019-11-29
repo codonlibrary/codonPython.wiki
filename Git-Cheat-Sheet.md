@@ -33,7 +33,7 @@ Fetch and **merge** any commits from the tracking remote branch.
 ```r
 $ git pull origin master
 ```
-Pull latest commits from master branch. **It is highly advised that you pull from the master branch regularly to limit merge conflicts**
+Pull latest commits from master branch. **It is highly advised that you pull from the master branch regularly to limit merge conflicts**.
 
 ```r
 $ git add .
