@@ -26,7 +26,10 @@ $ git pull
 Fetch and **merge** any commits from the tracking remote branch.
 
 ```r
-$ git add [file]
+$ git add .
+```
+```r
+$ git add --patch
 ```
 Add a **ﬁle** as it looks now to your next commit (stage).
 
