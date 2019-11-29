@@ -16,6 +16,11 @@ $ git branch
 List your **branches**. a * will appear next to the currently active branch.
 
 ```r
+$ git status
+```
+Check current working branch for untracked files or can be used to check current local branch against remote branch.
+
+```r
 $ git checkout
 ```
 Switch to another branch and **check it out** into your working directory.
@@ -24,6 +29,11 @@ Switch to another branch and **check it out** into your working directory.
 $ git pull
 ```
 Fetch and **merge** any commits from the tracking remote branch.
+
+```r
+$ git pull origin master
+```
+Pull latest commits from master branch. **It is highly advised that you pull from the master branch regularly to limit merge conflicts**
 
 ```r
 $ git add .
