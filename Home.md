@@ -25,6 +25,6 @@ This series of [GitHub Videos](https://github.com/codonlibrary/codonPython/wiki/
 
 ### Glossary 
 
-Not used to lingo? Hopefully this [jargon buster](https://github.com/codonlibrary/codonPython/wiki/4.-Jargon-Buster) can help!
+Not used to lingo? Hopefully this [jargon buster](https://github.com/codonlibrary/codonPython/wiki/Jargon-Buster) can help!
 
 Again, if you need any further help please email codon.library@nhs.net
