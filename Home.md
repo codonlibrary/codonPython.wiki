@@ -21,7 +21,6 @@ This series of [GitHub Videos](https://github.com/codonlibrary/codonPython/wiki/
 * [Installing codonPython](https://github.com/codonlibrary/codonPython/wiki/1.-Installing-codonPython) to enable use of the code.
 * [Forking and cloning](https://github.com/codonlibrary/codonPython/wiki/1.-Forking-and-Cloning-codonPython) the repository so that you can contribute.
 * [How to checkout a branch](https://github.com/codonlibrary/codonPython/wiki/2b.-Checkout-a-branch-using-GitBash) so that you can contribute.
-* [Removing a commit](https://github.com/codonlibrary/codonPython/wiki/3.-Removing-a-Commit-From-a-GitHub-Repository) (*Only to be used in emergencies*)
 * [Useful Git commands](https://github.com/codonlibrary/codonPython/wiki/2c.-Git-Cheat-Sheet)
 
 ### Glossary 
