@@ -2,7 +2,7 @@
 
 The `codon` project was created to increase code sharing, consistancy of code and coding standards, and encourage collaboration. The repository contains Python, R and SQL code for ease of use in workflows on platforms used within NHS Digital, such as Databricks. 
 
-Everything you need to use the repository should be available on the GitHub pages however if you require any more information or assistance then please email **codon.library@nhs.net**. 
+Everything you need to use the repository should be available on the [GitHub pages](https://codonlibrary.github.io/codonPython/index.html) however if you require any more information or assistance then please email **codon.library@nhs.net**. 
 
 `codonPython` aims to reduce the barrier for entry for analysis and provide software development experience for those at a higher level of technical ability.
 
