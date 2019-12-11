@@ -13,7 +13,7 @@ The best way to navigate the wiki is by using the menu on the right hand side bu
 ### New to GitHub?
 Are you new to GitHub and/or Git? If so we have compiled a few guidance documents / links to videos that will get you up to speed. 
 
-This series of [GitHub Videos](https://github.com/codonlibrary/codonPython/wiki/2a.-GitHub-for-Beginners) introduce  Branches, Forks and Pull Request, as well as the use of Command Line in Git. 
+This series of [GitHub Videos](https://github.com/codonlibrary/codonPython/wiki/1.-GitHub-for-Beginners) introduce  Branches, Forks and Pull Request, as well as the use of Command Line in Git. 
 
 ### How-to Guides / Useful Info
 
