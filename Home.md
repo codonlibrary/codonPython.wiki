@@ -18,10 +18,10 @@ This series of [GitHub Videos](https://github.com/codonlibrary/codonPython/wiki/
 ### How-to Guides / Useful Info
 
 **Using and contributing to codonPython**
-* [Installing codonPython](https://github.com/codonlibrary/codonPython/wiki/1.-Installing-codonPython) to enable use of the code.
-* [Forking and cloning](https://github.com/codonlibrary/codonPython/wiki/1.-Forking-and-Cloning-codonPython) the repository so that you can contribute.
-* [How to checkout a branch](https://github.com/codonlibrary/codonPython/wiki/2b.-Checkout-a-branch-using-GitBash) so that you can contribute.
-* [Useful Git commands](https://github.com/codonlibrary/codonPython/wiki/2c.-Git-Cheat-Sheet)
+* [Installing codonPython](https://github.com/codonlibrary/codonPython/wiki/2.-Installing-codonPython) to enable use of the code.
+* [Forking and cloning](https://github.com/codonlibrary/codonPython/wiki/3.-Forking-and-Cloning-codonPython) the repository so that you can contribute.
+* [How to checkout a branch](https://github.com/codonlibrary/codonPython/wiki/4.-Checkout-a-branch-using-GitBash) so that you can contribute.
+* [Useful Git commands](https://github.com/codonlibrary/codonPython/wiki/Git-Cheat-Sheet)
 
 ### Glossary 
 
