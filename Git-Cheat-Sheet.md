@@ -60,7 +60,6 @@ $ git push [alias][branch]
 $ git checkout -b{branch_name} --track {remote_branch_name}
 ```
 Create a new local branch tracking a remote branch.
- 
 <br />
 <br />
 <br />
