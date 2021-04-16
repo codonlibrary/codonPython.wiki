@@ -35,6 +35,9 @@ $ git pull origin master
 ```
 Pull latest commits from master branch. **It is highly advised that you pull from the master branch regularly to limit merge conflicts**.
 
+'''r
+$ git add {path+filename}
+'''
 ```r
 $ git add .
 ```
@@ -53,6 +56,11 @@ $ git push [alias][branch]
 ```
 **Transmit** local branch commits to **remote** repository branch.
 
+'''r
+$ git checkout -b{branch_name} --track {remote_branch_name}
+'''
+Create a new local branch tracking a remote branch.
+ 
 <br />
 <br />
 <br />
