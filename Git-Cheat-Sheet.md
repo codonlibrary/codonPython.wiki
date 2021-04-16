@@ -21,9 +21,19 @@ $ git status
 Check current working branch for untracked files or can be used to check current local branch against remote branch.
 
 ```r
-$ git checkout
+$ git checkout {branch_name}
 ```
 Switch to another branch and **check it out** into your working directory.
+
+```r
+$ git checkout -b{branch_name}
+```
+Create a new local branch
+
+```r
+$ git checkout -b{branch_name} --track {remote_branch_name}
+```
+Create a new local branch tracking a remote branch.
 
 ```r
 $ git pull
@@ -56,10 +66,6 @@ $ git push [alias][branch]
 ```
 **Transmit** local branch commits to **remote** repository branch.
 
-```r
-$ git checkout -b{branch_name} --track {remote_branch_name}
-```
-Create a new local branch tracking a remote branch.
 <br />
 <br />
 
