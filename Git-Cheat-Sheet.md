@@ -62,7 +62,6 @@ $ git checkout -b{branch_name} --track {remote_branch_name}
 Create a new local branch tracking a remote branch.
 <br />
 <br />
-<br />
 
 > This is not an exhaustive document of the most common GitBash commands. If there are any you use frequently that have been missed additions are welcomed.
 
